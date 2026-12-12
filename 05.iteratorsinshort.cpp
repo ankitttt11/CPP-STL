@@ -70,6 +70,8 @@ int main()
     //2 3
 
     //**Auto keyword
+    //auto automatically determines 
+    //the data type of a variable based on the value assigned to it.
 
 
 
